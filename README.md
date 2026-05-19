@@ -6,6 +6,7 @@ Read LICENSE for information.
 
 ## SETUP
 In Config/
+  
   Change the IP address in Config/BotConfig.cs
   
   If you changed the port, also change it in Config/ServerConfig.cs
